@@ -21,3 +21,4 @@ export default function DestinatieCard({ destinatie, onToggle, onDelete }) {
     </article>
   );
 }
+
